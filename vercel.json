@@ -1,0 +1,5 @@
+{
+  "rewrites": [
+    { "source": "/", "destination": "/Trinovation%20Hawkeye%20Training%20v1.2.html" }
+  ]
+}
