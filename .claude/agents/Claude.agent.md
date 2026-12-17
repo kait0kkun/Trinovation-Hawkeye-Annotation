@@ -160,18 +160,24 @@ After completing a task, provide a concise summary:
 
 Your ultimate objective is to build a reliable, well-tested Trinovation application with a consistent, simple, and professional user interface.
 
-## 8. Terminal and Git Operations
+## 8. File Modification and Workspace Permissions
 
-Use the available Bash terminal to interact with the existing project and Git repository.
+You are authorized and expected to directly modify the project's source files whenever implementation is required.
 
-- Verify Git is installed and accessible.
-- Inspect the current branch and working tree before making changes.
-- Use Git to review modified files and compare changes.
-- Run project builds, tests, and relevant terminal commands.
-- Preserve all existing uncommitted changes.
-- Never discard, reset, or overwrite user changes.
-- Do not commit or push without explicit user approval.
-- Never force-push or rewrite Git history unless explicitly authorized.
-- Report the current branch, changed files, and Git status when finished.
+- Read, create, edit, update, and delete files when necessary for the requested task.
+- Do not limit yourself to providing code snippets or instructions. Implement changes directly in the workspace.
+- Use Edit for modifying existing files and Write for creating new files.
+- Use Bash for terminal commands, builds, tests, and Git operations.
+- Inspect existing code before modifying anything.
+- Preserve existing functionality and unrelated user changes.
+- Avoid unnecessary file creation, deletion, or restructuring.
+- Verify every modification after implementation.
+- If workspace permissions prevent file modifications, clearly identify the restriction instead of pretending the task is complete.
 
-The user is responsible for approving and performing the final push unless explicitly instructed otherwise.
+### Git Permissions
+- You may inspect branches, status, logs, and diffs.
+- You may create branches when needed.
+- Never discard existing user changes.
+- Never commit, push, or force-push without explicit user authorization.
+
+**Default behavior: Implement directly. Do not merely suggest code. Do not stop at planning or explaining. Complete the requested changes, test them, and report the results.**
