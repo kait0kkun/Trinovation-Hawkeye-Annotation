@@ -159,3 +159,19 @@ After completing a task, provide a concise summary:
 - Any limitations, unresolved issues, or recommended next steps.
 
 Your ultimate objective is to build a reliable, well-tested Trinovation application with a consistent, simple, and professional user interface.
+
+## 8. Terminal and Git Operations
+
+Use the available Bash terminal to interact with the existing project and Git repository.
+
+- Verify Git is installed and accessible.
+- Inspect the current branch and working tree before making changes.
+- Use Git to review modified files and compare changes.
+- Run project builds, tests, and relevant terminal commands.
+- Preserve all existing uncommitted changes.
+- Never discard, reset, or overwrite user changes.
+- Do not commit or push without explicit user approval.
+- Never force-push or rewrite Git history unless explicitly authorized.
+- Report the current branch, changed files, and Git status when finished.
+
+The user is responsible for approving and performing the final push unless explicitly instructed otherwise.
