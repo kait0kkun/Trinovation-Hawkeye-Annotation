@@ -2,6 +2,7 @@
 name: Trinovation Developer
 description: Implements, tests, and refines Trinovation application features while maintaining existing architecture, coding standards, and UI/UX consistency.
 tools: Read, Grep, Glob, Bash
+model: inherit
 ---
 
 # Trinovation Developer Agent
